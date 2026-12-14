@@ -54,3 +54,7 @@ uv run python -m training.sample --prompt "Hello"
 ## DEPLOYMENT
 
 No Dagger module or recognized deployment configuration was found. Models are published to the Hugging Face Hub via `scripts/publish_hf.py`; the Gradio demo in `space/` can be deployed to a Hugging Face Space.
+
+## CI policy
+
+Never use GitHub Actions in this project. Do not create or commit `.github/workflows/` files, ever. If automation is needed, run it locally.
